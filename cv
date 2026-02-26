@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - VALISOA Nomenjanahary Tahiry Ny aina Johnny</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+        }
+
+        .container {
+            width: 800px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .info {
+            color: #555;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>VALISOA Nomenjanahary Tahiry Ny aina Johnny</h1>
+        <p class="info">Étudiant en L1 Informatique</p>
+
+        <div class="section">
+            <h2>Profil</h2>
+            <p>
+                Étudiant en première année Informatique (L1), motivé et passionné par la programmation
+                et le développement web. Je cherche à développer mes compétences techniques
+                et acquérir de l'expérience professionnelle.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Formation</h2>
+            <p>
+                <strong>Licence 1 Informatique</strong><br>
+                Université de Fianarantsoa Ecole de Management et d'Innovation Technologique– 
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Compétences</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Notions de programmation</li>
+                <li>Bureautique (Word, Excel)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Langues</h2>
+            <ul>
+                <li>Malagasy</li>
+                <li>Français</li>
+                <li>Anglais (niveau débutant)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p>Email : valisoajohnny3@gmail.com</p>
+            <p>Téléphone : +261 34 30 989 06</p>
+        </div>
+
+        <div class="footer">
+            © 2026 - CV de VALISOA Nomenjanahary Tahiry Ny aina Johnny
+        </div>
+    </div>
+
+</body>
+</html>
